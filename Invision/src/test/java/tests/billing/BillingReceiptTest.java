@@ -39,7 +39,7 @@ public class BillingReceiptTest extends BaseTest {
     @Test
     public void searchByRegistrationNumber() {
 
-        page.searchByRegistration("IH-IVC-26-0391");
+        page.searchByRegistration("IH-IVC-26-0393");
         page.clickTopSearch();
 
         boolean result = page.isResultDisplayed();
@@ -59,7 +59,7 @@ public class BillingReceiptTest extends BaseTest {
     @Test
     public void searchByPhoneNumber() {
 
-        page.searchByPhone("1234567891");
+        page.searchByPhone("12345678156");
         page.clickTopSearch();
 
         boolean result = page.isResultDisplayed();
@@ -99,8 +99,8 @@ public class BillingReceiptTest extends BaseTest {
 
         page.advanceSearchByRegistration(
                 "IH-IVC-26-0391",
-                "01-07-2026",
-                "01-09-2026"
+                "01-11-2026",
+                "01-12-2026"
         );
 
         boolean result = page.isResultDisplayed();
