@@ -35,7 +35,7 @@ public class ComplaintOcularTest extends BaseTest {
         ocularPage = new ComplaintOcularPage(driver);
 
         // SEARCH AND OPEN PATIENT
-        actionPage.searchByDate("22-06-2026", "30-06-2026");
+        actionPage.searchByDate("22-11-2026", "30-12-2026");
         actionPage.clickFirstRowPlusIcon();
     }
 
