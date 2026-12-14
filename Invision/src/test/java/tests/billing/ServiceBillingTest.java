@@ -40,7 +40,7 @@ public class ServiceBillingTest extends BaseTest {
     @Test
     public void searchByRegistrationNumber() {
 
-        page.searchByRegistration("IH-IVC-26-0395");
+        page.searchByRegistration("IH-IVC-26-0396");
         page.clickTopSearch();
 
         boolean result = page.isResultDisplayed();
