@@ -37,7 +37,7 @@ public class SpectacleBookingTest extends BaseTest {
     @Test
     public void searchByRegistrationNumber() {
 
-        page.searchByRegistration("IH-IVC-26-0391");
+        page.searchByRegistration("IH-IVC-26-0395");
         page.clickTopSearch();
     }
 
@@ -72,7 +72,7 @@ public class SpectacleBookingTest extends BaseTest {
 
         page.performAdvanceSearch(
                 "Delivered",
-                "IH-IVC-26-0390",
+                "IH-IVC-26-0391",
                 "Rahul",
                 "9876543210",
                 true,
